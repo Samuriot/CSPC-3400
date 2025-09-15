@@ -1,0 +1,20 @@
+(define (print data)
+	(display data)
+	(display "\n")
+)
+
+(define (input prompt)
+	(display prompt)
+	(read)
+)
+
+(define op (input "Provide an operation: "))
+(define x (input "Provide a number: "))
+(define y (input "Provide a number: "))
+
+(cond ((equal? op "+") (print (+ x y)))
+	((equal? op "-") (print (- x y)))
+	((equal? op "/") (print (/ x y)))
+	((equal? op "*") (print (* x y)))
+	((equal? op "%") (print (modulo x y)))
+;(print (+ x y)

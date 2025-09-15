@@ -1,0 +1,29 @@
+18:question:Can this help with learning a new language?:5:21:22
+19:answer:React.js:17::
+20:answer:Python:17::
+14:answer:Basketball Bobbleheads:9::
+15:answer:Marvel Rivals:10::
+16:answer:Skyrim:10::
+0:question:Is it a hobby?::1:2
+1:question:Does this involve collecting cards?:0:3:4
+2:question:Can you use this in a professional setting?:0:5:6
+3:question:Can you do this thing competitively?:1:7:8
+17:question:Is this primarily used in Front-End Dev?:5:19:20
+26:answer:Weightlifting:23::
+27:answer:Taco Bell:24::
+28:answer:Donuts:24::
+21:answer:Duolingo:18::
+22:answer:Desk Cubicle:18::
+23:question:Does this boost your stamina?:6:25:26
+24:question:Can you get this late at night?:6:27:28
+25:answer:Running a Marathon:23::
+4:question:Does this involve collecting figures?:1:9:10
+5:question:Does this involve Computer Science?:2:17:18
+6:question:Does this have a lot of health benefits?:2:23:24
+7:question:Is Pikachu considered one of the main characters of this?:3:11:12
+8:answer:Baseball Cards:3::
+9:question:Does this involve collecting fictional characters?:4:13:14
+10:question:Can you play this with your friends?:4:15:16
+11:answer:Pokemon:7::
+12:answer:Magic The Gathering:7::
+13:answer:Comic Book Figurines:9::

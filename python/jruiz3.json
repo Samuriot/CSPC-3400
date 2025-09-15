@@ -1,0 +1,340 @@
+{
+    "Lobby": {
+        "north": "BossOffice",
+        "south": "Armory",
+        "east": "BugNest",
+        "west": "Canteen",
+        "requirement": "n/a",
+        "objects": [
+            {
+                "objID": "DoorNorth", 
+                "type": "door",
+                "direction": "north",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with possible hopes of treasure"
+            },
+            {
+                "objID": "DoorSouth", 
+                "type": "door",                
+                "direction": "south",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A rusty looking door, with signs of humans passing through the area"
+            },
+            {
+                "objID": "DoorEast",
+                "type": "door", 
+                "direction": "east",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A door that has not been opened in years. You hear faint noises on the other side"
+            },
+            {
+                "objID": "DoorWest",
+                "type": "door",
+                "direction": "west", 
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A large vault door that emits an eerie aura from the inside. You hear loud thumps on the other side"
+            }
+        ],
+        "description": "An empty and abandoned room, looking rusty & old from years of work. 4 doors emerge, which path do you take?"
+    },    
+    "BossOffice": {
+        "north": "n/a",
+        "south": "Lobby",
+        "east": "n/a",
+        "west": "RadioactiveWormhole",
+        "requirement": "n/a",
+        "objects": [
+            {
+                "objID": "doorSouth", 
+                "type": "door",
+                "direction": "south",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "doorWest",
+                "type": "door", 
+                "direction": "west",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A dangerous aura eminates from the door. You feel drawn towards the danger."
+            },
+            {
+                "objID": "baseballBat", 
+                "type": "weapon",
+                "damage": 4,
+                "interactions": ["ATTACK", "TAKE", "LOOK"], 
+                "description": "A used and worn baseball bat. Could prove useful against some enemies."
+            },
+            {
+                "objID": "stimPack", 
+                "type": "healing",
+                "healing": 5,
+                "interactions": ["USE", "LOOK", "TAKE"], 
+                "description": "A health pack that doctors used to use at Urgent Care. Could heal some of your health"
+            },
+            {
+                "objID": "bandaids", 
+                "type": "healing",
+                "healing": 2,
+                "interactions": ["USE", "TAKE", "LOOK"], 
+                "description": "Worn-out bandages that doctors seemed to always use back in the day. Could heal some of your injuries"
+            }
+
+        ],
+        "description": "A large vault stands before you, resembling that of a glorious storage & treasure room."
+    },    
+    "Armory": {
+        "north": "Lobby",
+        "south": "n/a",
+        "east": "MutantPlayground",
+        "west": "n/a",
+        "requirement": "n/a",
+        "objects": [
+            {
+                "objID": "doorNorth", 
+                "type": "door",
+                "direction": "north",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "doorEast", 
+                "type": "door",
+                "direction": "east",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "An oddly comfortable aura eminates from the door. You feel drawn towards the comfort."
+            },
+            {
+                "objID": "bbGun", 
+                "type": "weapon",
+                "damage": 8,
+                "interactions": ["ATTACK", "LOOK", "TAKE"], 
+                "description": "A barely used BB gun that looks like it's from Walmart. It seems like it already has ammo"
+            },
+            {
+                "objID": "Tylenol", 
+                "type": "healing",
+                "healing": -4,
+                "interactions": ["TAKE", "LOOK", "USE"], 
+                "description": "Some really old tylenol! I wonder if it still works (I wouldn't bank on it)!"
+            }
+        ],
+        "description": "A large room with weapons, treasure, and gear on the floor and tables."
+    },
+    "BugNest": {
+        "north": "n/a",
+        "south": "MutantPlayground",
+        "east": "n/a",
+        "west": "Lobby",
+        "requirement": "n/a",
+        "objects": [
+            {
+                "objID": "doorSouth", 
+                "type": "door",
+                "direction": "south",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "An oddly comfortable aura eminates from the door. You feel drawn towards the comfort."
+            },
+            {
+                "objID": "doorWest", 
+                "type": "door",
+                "direction": "west",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "radroach", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A huge mutated cockroach that seems to have mutated over years of exposure to nuclear fallout."
+            },
+            {
+                "objID": "spiderMite",
+                "type": "enemy",
+                "damage": 3,
+                "health": 10, 
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A mutant spider with bigger and longer legs. It has definitely changed over the years because of nuclear fallout."
+            },
+            {
+                "objID": "baseballBat", 
+                "type": "weapon",
+                "damage": 4,
+                "interactions": ["ATTACK", "TAKE", "LOOK"], 
+                "description": "A used and worn baseball bat. Could prove useful against some enemies."
+            }
+        ],
+        "description": "A quiet and dark room that has aged with time. Suddenly, you feel a sense that you are not alone."
+    },
+    "Canteen": {
+        "north": "RadioactiveWormhole",
+        "south": "n/a",
+        "east": "Lobby",
+        "west": "n/a",
+        "requirement": "n/a",
+        "objects": [
+            {
+                "objID": "doorNorth", 
+                "type": "door",
+                "direction": "north",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A dangerous aura eminates from the door. You feel drawn towards the danger."
+            },
+            {
+                "objID": "doorEast", 
+                "type": "door",
+                "direction": "east",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "Jimothy",
+                "type": "enemy",
+                "damage": 3,
+                "health": 10, 
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A gentleman wearing a full tuxedo. He smiles creepily at you and does not want to talk."
+            },
+            {
+                "objID": "Steve", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A gentleman wearing a full tuxedo. He makes full eye-contact with you the entire time."
+            },
+            {
+                "objID": "Charles", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A gentleman wearing a full tuxedo. He holds a baseball ball and looks like he knows how to use it."
+            }
+        ],
+        "description": "A brightly lit room with food and arrangements set up. You feel as though this is too good to be true."
+    },    
+    "MutantPlayground": {
+        "north": "BugNest",
+        "south": "winRoom",
+        "east": "n/a",
+        "west": "Armory",
+        "requirement": "key1",
+        "objects": [
+            {
+                "objID": "doorNorth", 
+                "type": "door",
+                "direction": "north",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A dangerous aura eminates from the door. You feel drawn towards the danger."
+            },
+            {
+                "objID": "doorSouth", 
+                "type": "door",
+                "direction": "south",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "doorWest", 
+                "type": "door",
+                "direction": "west",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "mutantZombie", 
+                "type": "boss",
+                "damage": 8,
+                "health": 20,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A strong zombie stands before you, are you able to defeat him?"
+            },
+            {
+                "objID": "radroach", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A huge mutated cockroach that seems to have mutated over years of exposure to nuclear fallout."
+            },
+            {
+                "objID": "spiderMite", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A mutant spider with bigger and longer legs. It has definitely changed over the years because of nuclear fallout."
+            }
+        ],
+        "description": "A vast and great room that presents itself with an extremely hostile aura. Choose to explore and determine the source of this hostility."
+    },
+    "RadioactiveWormhole": {
+        "north": "winRoom",
+        "south": "Canteen",
+        "east": "BossOffice",
+        "west": "n/a",
+        "requirement": "key2",
+        "objects": [
+            {
+                "objID": "doorNorth", 
+                "type": "door",
+                "direction": "north",
+                "interactions": ["OPEN", "TAKE"], 
+                "description": "A dangerous aura eminates from the door. You feel drawn towards the danger."
+            },
+            {
+                "objID": "doorSouth", 
+                "type": "door",
+                "direction": "south",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "doorWest", 
+                "type": "door",
+                "direction": "west",
+                "interactions": ["LOOK", "OPEN"], 
+                "description": "A promising looking door, with a familiar feeling of being here before"
+            },
+            {
+                "objID": "radioactiveButterfly",
+                "type": "boss",
+                "damage": 8,
+                "health": 20, 
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A ginormous butterfly that flies around you, trying its best to disorient and confuse you."
+            },
+            {
+                "objID": "radroach",
+                "type": "enemy",
+                "damage": 3,
+                "health": 10, 
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A huge mutated cockroach that seems to have mutated over years of exposure to nuclear fallout."
+            },
+            {
+                "objID": "spiderMite", 
+                "type": "enemy",
+                "damage": 3,
+                "health": 10,
+                "interactions": ["LOOK", "FIGHT"], 
+                "description": "A mutant spider with bigger and longer legs. It has definitely changed over the years because of nuclear fallout."
+            }
+        ],
+        "description": "You approach a room with little to no power holding everything together. Lights flicker as you see something move in the corner of your eye."
+    },
+    "winRoom": {
+        "north": "n/a",
+        "south": "n/a",
+        "east": "n/a",
+        "west": "n/a",
+        "requirement": "n/a",
+        "objects": [
+        ],
+        "description": "You have escaped the vault. Congratulations!"
+    }
+}
+

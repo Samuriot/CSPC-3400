@@ -1,0 +1,30 @@
+(define (iota-by-append curr stop l)
+    (cond ((zero? (- stop curr)) (reverse l))
+        (else (iota-by-append (+ curr 1) stop (append (list curr) l)))
+    )
+)
+
+(define (iota-by-cons curr stop l)
+    (cond ((zero? (- stop curr)) (reverse l))
+        (else (iota-by-cons (+ curr 1) stop (cons curr l)))
+    )
+)
+
+(define (even-fibo count prev curr l)
+    (if (zero? (- count 1000000000)) 0 (reverse l))
+    (cond ()
+
+    )
+)
+
+(define (print data)
+    (display data)
+    (display "\n")
+)
+
+(define la (iota-by-append 0 10 (list)))
+(define lc (iota-by-cons 0 10 (list)))
+(print "List by Append:")
+(print la)
+(print "List by Construct:")
+(print lc)
